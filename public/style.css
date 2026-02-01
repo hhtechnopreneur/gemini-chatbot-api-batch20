@@ -1,0 +1,126 @@
+:root {
+    --bg-color: #ffffff;
+    --text-color: #333333;
+    --chat-box-bg: #f9f9f9;
+    --container-bg: #ffffff;
+    --border-color: #ccc;
+    --input-bg: #ffffff;
+    --button-bg: #007bff;
+    --button-text: #ffffff;
+    --user-bubble-bg: #007bff;
+    --user-bubble-text: #ffffff;
+    --bot-bubble-bg: #e4fce8;
+    --bot-bubble-text: #333333;
+    --heading-color: #333333;
+}
+
+body.dark-mode {
+    --bg-color: #1a1a1a;
+    --text-color: #e0e0e0;
+    --chat-box-bg: #2a2a2a;
+    --container-bg: #242424;
+    --border-color: #444;
+    --input-bg: #333;
+    --button-bg: #0056b3;
+    --button-text: #ffffff;
+    --user-bubble-bg: #375a7f;
+    --user-bubble-text: #ffffff;
+    --bot-bubble-bg: #2c3e50;
+    --bot-bubble-text: #e0e0e0;
+    --heading-color: #e0e0e0;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.container {
+    background-color: var(--container-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+h1 {
+    color: var(--heading-color);
+}
+
+#chat-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    height: 400px;
+    overflow-y: scroll;
+    background-color: var(--chat-box-bg);
+}
+
+.message {
+    padding: 10px 15px;
+    border-radius: 18px;
+    max-width: 75%;
+    word-wrap: break-word;
+    line-height: 1.4;
+}
+
+.user-message {
+    background-color: var(--user-bubble-bg);
+    color: var(--user-bubble-text);
+    align-self: flex-end;
+}
+
+.bot-message {
+    background-color: var(--bot-bubble-bg);
+    color: var(--bot-bubble-text);
+    align-self: flex-start;
+}
+
+#chat-form {
+    display: flex;
+    margin-top: 10px;
+}
+
+#user-input {
+    flex-grow: 1;
+    background-color: var(--input-bg);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 10px;
+}
+
+button {
+    background-color: var(--button-bg);
+    color: var(--button-text);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+#theme-toggle {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+
+.bot-message h3 {
+    margin-top: 0;
+    font-size: 1.1em;
+}
+
+.bot-message hr {
+    border: none;
+    border-top: 1px solid var(--border-color);
+    margin: 10px 0;
+}
+
+.bot-message strong {
+    font-weight: bold;
+}
